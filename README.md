@@ -1,5 +1,7 @@
 # Blind Multi-Model Reanalysis of Chemical-Disequilibrium Biosignature Pairs in Temperate JWST Sub-Neptune and Super-Earth Transmission Spectra
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164112.svg)](https://doi.org/10.5281/zenodo.25164112)
+
 A blind, pre-registered, three-estimator atmospheric retrieval and Transit Light Source Effect (TLSE) reanalysis of public **HST + JWST** transmission spectra of temperate sub-Neptunes and super-Earths (**LHS 1140 b**, **GJ 9827 d**, **K2-18 b**, and **TOI-270 d** across two independent NIRSpec G395H reductions), testing for robust **`CH4 + CO2`** chemical-disequilibrium pairs using official **HITRAN2020** line lists (`769,931` lines across `H2O, CH4, CO2, NH3, CO, SO2`).
 
 ---
@@ -111,6 +113,16 @@ python3 src/run_unblind.py
 # 4. Reproduce 3-seed SMC stability check
 python3 src/verify_smc_stability.py
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or analysis, please cite:
+
+- Pinho, R. (2026). *Blind Multi-Model Reanalysis of Chemical-Disequilibrium Biosignature Pairs in Temperate JWST Sub-Neptune and Super-Earth Transmission Spectra* (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25164112 (Concept DOI: https://doi.org/10.5281/zenodo.25164111)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 

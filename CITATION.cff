@@ -7,6 +7,7 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 repository-code: "https://github.com/rpinho/jwst-exoplanet-disequilibrium-2026"
+doi: "10.5281/zenodo.25164112"
 version: "1.1.0"
 license: CC-BY-4.0
 date-released: "2026-12-13"
