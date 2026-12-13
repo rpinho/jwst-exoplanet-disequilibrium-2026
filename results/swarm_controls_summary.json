@@ -1,0 +1,45 @@
+{
+  "n_injections_total": 2000,
+  "n_injections_smc": 200,
+  "n_nulls_total": 2500,
+  "n_nulls_flat": 1000,
+  "n_nulls_scrambled": 1000,
+  "n_nulls_pure_tlse": 500,
+  "n_nulls_smc": 350,
+  "elapsed_s": 1713.97,
+  "injections": {
+    "clear_diseq_n": 800,
+    "clear_diseq_recall_est_a_3sig": 1.0,
+    "clear_diseq_recall_est_b_3sig": 1.0,
+    "clear_diseq_recall_est_c_2p5sig": 0.9925,
+    "high_cloud_n": 600,
+    "high_cloud_pair_rate_est_a_3sig": 0.4983,
+    "high_cloud_pair_rate_est_b_3sig": 0.4667,
+    "single_or_weak_n": 600,
+    "single_or_weak_pair_far_est_a_3sig": 0.0033,
+    "single_or_weak_pair_far_est_b_3sig": 0.1167
+  },
+  "nulls": {
+    "flat_pair_far_est_a_3sig": 0.0,
+    "flat_pair_far_est_b_3sig": 0.0,
+    "flat_pair_far_est_c_2p5sig": 0.001,
+    "scrambled_pair_far_est_a_3sig": 0.0,
+    "scrambled_pair_far_est_b_3sig": 0.0,
+    "scrambled_pair_far_est_c_2p5sig": 0.002,
+    "pure_tlse_pair_far_est_a_3sig": 0.0,
+    "pure_tlse_ch4_far_est_a_3sig": 0.004,
+    "pure_tlse_pair_far_est_b_3sig": 0.0,
+    "pure_tlse_ch4_far_est_b_3sig": 0.0,
+    "pure_tlse_pair_far_est_c_2p5sig": 0.0,
+    "consensus_pair_far_flat_upper": 0.0,
+    "consensus_pair_far_scrambled_upper": 0.0,
+    "consensus_pair_far_pure_tlse_upper": 0.0
+  },
+  "gates": {
+    "clear_diseq_recall_ge_90pct": true,
+    "flat_scrambled_far_le_1pct": true,
+    "pure_tlse_far_est_b_le_2pct": true,
+    "ALL_PASS": true
+  },
+  "est_b_recheck_elapsed_s": 2676.51
+}

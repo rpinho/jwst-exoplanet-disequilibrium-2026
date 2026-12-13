@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "Blind Multi-Model Reanalysis of Chemical-Disequilibrium Biosignature Pairs in Temperate JWST Sub-Neptune and Super-Earth Transmission Spectra"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/jwst-exoplanet-disequilibrium-2026"
+version: "1.1.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered, three-estimator atmospheric retrieval and stellar
+  contamination (TLSE) reanalysis of public HST+JWST transmission spectra of
+  temperate sub-Neptunes and super-Earths (LHS 1140 b, GJ 9827 d, K2-18 b, and
+  TOI-270 d across two independent G395H reductions), using HITRAN2020 opacities
+  (769,931 lines across H2O, CH4, CO2, NH3, CO, SO2) and three independent
+  estimators: (A) bounded nonlinear least-squares + BIC/AICc, (B) vectorized
+  Adaptive Tempered Sequential Monte Carlo (SMC, ESS = 989-1,000 / 1,000,
+  min_ess = 850.0) with joint Rackham (2018) TLSE marginalization, and (C)
+  non-parametric continuum-detrended matched filtering with permutation
+  calibration. Validated pre-unblinding on a 4,500-spectrum synthetic swarm
+  (0.000% consensus and Est B null FAR across flat, scrambled, and pure-TLSE
+  nulls; 100.0% clear CH4+CO2 recall in Est A and Est B) and the real JWST
+  NIRSpec PRISM positive control WASP-39 b (ALL_PASS: Est B CO2 = 12.96 sigma,
+  H2O = 8.03 sigma, CO = 3.17 sigma, SO2 = 3.17 sigma, CH4 = 0.00 sigma,
+  NH3 = 0.00 sigma). Audited to VERDICT: ACCEPT in Round 2 by an independent
+  blind CLEAN_ROOM referee. Across the temperate targets: LHS 1140 b shows no
+  robust molecular detection (lnB(atm/TLSE) = -1.06); GJ 9827 d shows strong
+  H2O (4.08 / 3.68 / 2.48 sigma) in a high-mu (21.2 amu) envelope with no
+  CH4+CO2; K2-18 b shows solid CH4 (4.55 / 4.16 / 2.50 sigma), weak CO2
+  (< 3 sigma across all 3 estimators: 1.60 / 2.12 / 1.40 sigma), and NH3
+  UL95 < -3.95; TOI-270 d shows a reduction-dependent CH4 + CO2 detection in
+  Felix25 G395H (CH4 10.40 / 7.10 / 4.77 sigma, CO2 4.34 / 3.68 / 4.27 sigma)
+  in a hot, high-mu (13.5 amu) abiotic envelope, whereas CO2 stays below gate
+  in HM24 (3.14 / 1.58 / 2.02 sigma). Directed by Ricardo Pinho; pipeline
+  implementation, statistical analysis, and independent blind CLEAN_ROOM
+  refereeing were performed with AI assistance; all numbers are reproduced from
+  public NASA Exoplanet Archive and HITRAN2020 data and locked by 14 automated
+  pytest regression tests. Not externally peer-reviewed.
+keywords:
+  - exoplanets
+  - JWST
+  - transmission spectroscopy
+  - atmospheric retrieval
+  - chemical disequilibrium
+  - biosignatures
+  - sequential Monte Carlo
+  - K2-18 b
+  - TOI-270 d
+  - LHS 1140 b
+  - GJ 9827 d
+  - open science

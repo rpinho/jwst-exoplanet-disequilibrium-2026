@@ -1,0 +1,57 @@
+{
+  "assumption_1_tlse": {
+    "planck_tlse_only_est_a_sigma": {
+      "H2O": 0.591,
+      "CH4": 0.0,
+      "CO2": 0.741
+    },
+    "planck_tlse_only_est_b_ln_b_atm_vs_tlse": -8.53,
+    "planck_tlse_only_est_c_cal_snr": {
+      "H2O": 1.276,
+      "CH4": 0.0,
+      "CO2": 0.598
+    },
+    "cool_spot_photospheric_h2o_counterexample_est_b_h2o_sigma": 6.725
+  },
+  "assumption_2_cloud_vs_mu": {
+    "true_mu_bg": 18.0,
+    "true_log10_p_cloud": 0.0,
+    "true_amplitude_ppm": 75.8,
+    "h2_cloudy_fit_chi2_noiseless_at_40ppm": 0.89,
+    "h2_cloudy_fit_log10_p_cloud": 0.092,
+    "h2_cloudy_fit_log10_H2O": -0.315,
+    "h2_cloudy_fit_log10_CO2": -2.35
+  },
+  "assumption_3_instrument_offset": {
+    "injected_offset_ppm": 120.0,
+    "without_free_offset_est_a_sigma": {
+      "H2O": 0.0,
+      "CH4": 2.265,
+      "CO2": 0.0
+    },
+    "with_free_offset_est_a_sigma": {
+      "H2O": 0.06,
+      "CH4": 0.0,
+      "CO2": 0.0
+    },
+    "recovered_offset_ppm": 139.3
+  },
+  "assumption_4_isothermal": {
+    "true_temps_K": [
+      250.0,
+      400.0
+    ],
+    "true_log10_vmr": {
+      "H2O": -3.0,
+      "CH4": -3.0,
+      "CO2": -3.5
+    },
+    "iso_fit_temp_K": 339.3,
+    "iso_fit_log10_vmr": {
+      "H2O": -2.441,
+      "CH4": -2.43,
+      "CO2": -2.93
+    },
+    "iso_fit_chi2_noiseless_at_40ppm": 0.796
+  }
+}
